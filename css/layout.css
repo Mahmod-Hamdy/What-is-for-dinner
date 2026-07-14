@@ -1,0 +1,124 @@
+/* Layout Out File For Responsive Design in all Screen📱💻 */
+
+/* breaking Point Design */
+/* xs */
+@media screen and (max-width:640px){
+.px-4 {
+    padding-right: 0.5rem !important;
+    padding-left: 0.5rem !important;
+}
+.nav-tabs .nav-link {
+    border: 0;
+    color: #6A7183;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+}
+.icon {
+    margin: 8px 0;
+}
+.nav-item{
+        margin-bottom: 10px !important;
+}
+section .container{
+    width: 90%;
+    margin: auto;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.inner-col-8{
+    margin: 20px !important;
+}
+.name h2 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 27px;
+    color: #101828;
+    margin-bottom:10px !important ;
+}
+.icons-image{
+    align-items: flex-start !important;
+}
+.name p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #4a5565;
+}
+.icon-span{
+    display:inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #4a5565;
+}
+.icon-plus-span{
+    transition: all 0.3s;
+}
+.icon-plus-span:hover .icon , .icon-span{
+    color: #FE4228;
+}
+.avatar .icon-span{
+    display: inline-block;
+}
+}
+/* s */
+@media screen and (min-width:641px) and (max-width:768px) {
+    .inner-section{
+        margin: 50px 0;
+    }
+    .px-4 {
+    padding-right: 1.1rem !important;
+    padding-left: 1.1rem !important;
+}
+.icons-image{
+    align-items: flex-start !important;
+}
+.icon {
+    margin: 8px 0;
+}
+.icon-span{
+    display:inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #4a5565;
+}
+.avatar .icon-span{
+    display: inline-block;
+}
+}
+/* md */
+@media screen and (min-width:769px) and (max-width:1024px){
+    .inner-section{
+        margin: 50px 0;
+    }
+    .px-4 {
+    padding-right: 1.1rem !important;
+    padding-left: 1.1rem !important;
+}
+.icons-image{
+    align-items: flex-start !important;
+}
+.icon-span{
+    display:inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #4a5565;
+}
+.avatar .icon-span{
+    display: inline-block;
+}
+.icon {
+    margin: 8px 0;
+}
+}
+/* lg */
+@media screen and (min-width:1025px) and (max-width:1280px){
+
+}
+/* xl */
+@media screen and (min-width:1281px){
+
+}
