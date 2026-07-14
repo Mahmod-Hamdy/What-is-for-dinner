@@ -245,7 +245,7 @@ var arrayOfFood=[{
         tip4:"Serve immediately."
     }
 },{
-    image:"../images/food.avif",
+    image:"./images/food.avif",
     rate: "4.9",
     review: "(420 reviews)",
     prepTime: "15 min",
